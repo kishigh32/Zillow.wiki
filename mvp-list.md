@@ -1,6 +1,6 @@
 # MVP List
 
-Zillow(name will change), a Zillow clone, is a website that allows users to find houses and their price for buying or renting and gives other options to users such as finding real estate agents or estimates of houses that are not on the market. 
+Zillow(name will change), a Zillow clone, is a website that allows users to find houses and their price for buying or renting and gives other options to users such as estimates of houses that are not on the market. 
 
 ### 1. Hosting on Heroku (03/0X/2022)
 ### 2. New account creation, login, and guest/demo login (03/0X+2/2022, 2 days)
