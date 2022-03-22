@@ -1,4 +1,4 @@
-## `users`
+### `users`
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -13,3 +13,5 @@
 - index on `username, unique: true`
 - index on `email, unique: true`
 - index on `session_token, unique: true`
+
+### `house`
