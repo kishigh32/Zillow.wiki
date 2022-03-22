@@ -15,5 +15,5 @@ Zillow(name will change), a Zillow clone, is a website that allows users to find
 - Users can lookup houses that are for rent or buy
 ### 6. Premium Options (03/0X+9/2022, 2 days)
 - Logged in users can create list of favorite places they want
-Logged in users can have a better search bar
+- Logged in users can have a better search bar
 ### 7. Production README (03/0X+10/2022, 0.5 days)
