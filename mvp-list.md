@@ -7,13 +7,13 @@ Zillow(name will change), a Zillow clone, is a website that allows users to find
 - Users can sign up, sign in, log out
 - Users can use a demo login to try the site
 - Users can't use certain features without logging in (Premium Options)
-### 3. Map (03/0X+4/2022, 2 day)
+### 3. Listings (03/0X+4/2022, 2 day)
 - Users can search houses and addresses on the map
-### 4. House Features (03/0X+6/2022, 2 day)
+### 4. Map (03/0X+6/2022, 2 day)
 - Users can see features of the houses they lookup
-### 5. Buy or Rent (03/0X+7/2022, 1 days)
+### 5. Search (03/0X+7/2022, 1 days)
 - Users can lookup houses that are for rent or buy
-### 6. Premium Options (03/0X+9/2022, 2 days)
+### 6. Favorites (03/0X+9/2022, 2 days)
 - Logged in users can create list of favorite places they want
 - Logged in users can have a better search bar
 ### 7. Production README (03/0X+10/2022, 0.5 days)
