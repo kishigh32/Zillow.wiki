@@ -5,5 +5,5 @@ Welcome to the Zillow wiki!
 + [MVP list](mvp-list)
 + [Schema](schema)
 + [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
++ [Frontend Routes and Component](frontend routes and component)
 + [Wireframes](wireframes)
