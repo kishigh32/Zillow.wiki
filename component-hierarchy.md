@@ -1,2 +1,1 @@
-## HTML
-* `/` HomePage
+* `HomePage`
