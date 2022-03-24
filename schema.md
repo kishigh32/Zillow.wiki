@@ -15,3 +15,11 @@
 - index on `session_token, unique: true`
 
 ### `house`
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| address     | string    | not null, indexed, unique |
+| features    | string    |                           |
+
+### `logged in`
