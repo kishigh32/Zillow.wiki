@@ -1,3 +1,2 @@
 ## HTML
-* /
-> HomePage
+* `/` HomePage
