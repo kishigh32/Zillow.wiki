@@ -1,2 +1,3 @@
 ## HTML
-- `GET` / - `StaticPagesController#root`
+- `/`
+..* `HomePage`
