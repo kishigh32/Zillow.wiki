@@ -14,12 +14,26 @@
 - index on `email, unique: true`
 - index on `session_token, unique: true`
 
+
 ### `house`
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | address     | string    | not null, indexed, unique |
-| features    | string    |                           |
+| features    | string    | not null                  |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
 
-### `logged in`
+
+### `list`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| loggedin_id | integer   | not null              |
+| name        | string    | not null              |
+| houses      | array     |                       |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
